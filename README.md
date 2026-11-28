@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <a href="https://drive.google.com/file/d/1kOCpw3oRLeqkp9l029VF2GTorJkdKF5B/view?usp=sharing">
+  <a href="https://drive.google.com/file/d/1mnnPJxum0sOK3iSTkrodA1I2yEziHQOo/view?usp=sharing">
     <img src="https://img.shields.io/badge/📄_AI%2FML_CV-View-blue?style=for-the-badge" alt="AI/ML CV"/>
   </a>
   <a href="https://www.linkedin.com/in/karim-samer-5965672b2/">
