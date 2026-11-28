@@ -1,89 +1,84 @@
-<h1 align="center">👋 Hey, I'm Karim Samer</h1>
-
-<h3 align="center">💻 Computer Engineering Student @ Ain Shams University</h3>
+<a href="https://github.com/karimsamer100"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/header.svg"><img src="assets/light/header.svg" alt="Karim Samer. AI Systems Engineer in the making. B.Sc. Computer and AI Engineering, Ain Shams University and UEL, class of 2027, Cairo."></picture></a>
 
 <p align="center">
-  <em>Exploring Machine Learning, Data Science, and Full-Stack Development</em>
+  <a href="https://drive.google.com/file/d/1mnnPJxum0sOK3iSTkrodA1I2yEziHQOo/view?usp=sharing"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/btn-cv.svg"><img src="assets/light/btn-cv.svg" alt="Open CV" height="44"></picture></a>&nbsp;
+  <a href="https://www.linkedin.com/in/karim-samer-5965672b2/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/btn-linkedin.svg"><img src="assets/light/btn-linkedin.svg" alt="LinkedIn" height="44"></picture></a>&nbsp;
+  <a href="mailto:karimsamer100@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/btn-email.svg"><img src="assets/light/btn-email.svg" alt="Email" height="44"></picture></a>&nbsp;
+  <a href="https://github.com/karimsamer100?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/btn-github.svg"><img src="assets/light/btn-github.svg" alt="All repositories" height="44"></picture></a>
 </p>
 
-<p align="center">
-  <a href="https://drive.google.com/file/d/1mnnPJxum0sOK3iSTkrodA1I2yEziHQOo/view?usp=sharing">
-    <img src="https://img.shields.io/badge/📄_AI%2FML_CV-View-blue?style=for-the-badge" alt="AI/ML CV"/>
-  </a>
-  <a href="https://www.linkedin.com/in/karim-samer-5965672b2/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-</p>
+I'm a final-year **Computer & AI Engineering** student at Ain Shams University (dual degree with UEL), working toward **AI systems engineering**: the whole path from data and models to retrieval, APIs and production. The part I care about most is making AI dependable: answers grounded in real data, conclusions backed by evidence, and services that keep working under load.
 
----
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/sec-work.svg"><img src="assets/light/sec-work.svg" alt="Selected work"></picture>
 
-## 🚀 About Me
+<a href="https://github.com/karimsamer100/DrRepo"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/drrepo.svg"><img src="assets/light/drrepo.svg" alt="DrRepo: evidence-driven repository auditing"></picture></a>
 
-- 🎓 Computer Engineering student passionate about intelligent systems and scalable applications  
-- 🤖 Focused on Machine Learning, Data Science, and AI-driven solutions  
-- 💻 Also experienced with Full-Stack web development using Node.js and React  
-- 🧠 Love bridging data insights with real-world impact  
-- 🌱 Constantly learning, experimenting, and refining my skills  
+<sub><code>Python</code> <code>FastAPI</code> <code>React + TypeScript</code> <code>Docker</code></sub>
 
----
+Audits a Python repository with Ruff, Bandit, Radon, pytest and coverage, keeps every finding tied to its evidence, and reports the **score** separately from the **confidence** in that score. Public repos are analysed statically; trusted code can run in a disposable Docker sandbox. One engine powers the web app, CLI, API, JSON and Markdown reports. An LLM can explain verified evidence but never decides whether a repo is healthy. [**Repo →**](https://github.com/karimsamer100/DrRepo)
 
-## 🛠️ Tech Stack
+<br>
 
-### 🧠 Machine Learning & Data Science
-<p align="left">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
-  <img src="https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"/>
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"/>
-  <img src="https://img.shields.io/badge/Matplotlib-11557c?style=for-the-badge&logo=python&logoColor=white" alt="Matplotlib"/>
-  <img src="https://img.shields.io/badge/Seaborn-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Seaborn"/>
-  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white" alt="Scikit-learn"/>
-</p>
+<a href="https://github.com/karimsamer100/Distributed-Rag-Project"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/distributed-rag.svg"><img src="assets/light/distributed-rag.svg" alt="Distributed RAG: master-worker system with three routing strategies"></picture></a>
 
-### 💻 Development & Tools
-<p align="left">
-  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" alt="C"/>
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++"/>
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React"/>
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js"/>
-  <img src="https://img.shields.io/badge/Express.js-404D59?style=for-the-badge&logo=express&logoColor=white" alt="Express.js"/>
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"/>
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux"/>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
-</p>
+<sub><code>Python</code> <code>FastAPI</code> <code>ChromaDB</code> <code>Ollama</code> <code>university team project</code></sub>
 
----
+A master scheduler queues and routes LLM requests to remote RAG workers, with heartbeats, retries and automatic task recovery. Tested with 1,000 concurrent requests and zero client-level failures; load-aware routing came out ~25% lower latency and ~27% higher throughput than round-robin in our benchmark. [**Repo →**](https://github.com/karimsamer100/Distributed-Rag-Project)
 
-## 📊 GitHub Overview
+<br>
 
-<p align="center">
-  <img 
-    src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=karimsamer100&layout=compact&theme=tokyonight&hide_border=true" 
-    alt="Top Languages" 
-    width="450px"
-  />
-</p>
+<a href="https://github.com/karimsamer100/Customer-Support-RAG-Powered-Intelligent-Chatbot"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/support-rag.svg"><img src="assets/light/support-rag.svg" alt="Support RAG: customer-support assistant grounded in past cases"></picture></a>
 
+<sub><code>Python</code> <code>FastAPI</code> <code>SentenceTransformers</code> <code>FAISS</code> <code>Docker</code> <code>Railway</code></sub>
 
+Retrieves similar historical support cases from a FAISS index built over ~123K processed support pairs, then has the LLM answer from that context. Shipped as an API with key auth, health and metrics endpoints, a monitoring dashboard, feedback logging and re-indexing scripts. [**Repo →**](https://github.com/karimsamer100/Customer-Support-RAG-Powered-Intelligent-Chatbot)
 
+<br>
 
----
+<a href="https://github.com/MahmoudNagiubX/SirenGrid"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/sirengrid.svg"><img src="assets/light/sirengrid.svg" alt="SirenGrid: emergency response coordination for Cairo"></picture></a>
 
-## 📫 Let's Connect
+<sub><code>FastAPI</code> <code>Flutter</code> <code>team Code Titans</code> <code>IMPACT ECU 2026 hackathon</code></sub>
 
-<p align="left">
-  💼 Open for collaborations and projects<br>
-  📧 Reach me via <a href="https://www.linkedin.com/in/karim-samer-5965672b2/">LinkedIn</a><br>
-  🌐 Portfolio: <em>Coming soon!</em>
-</p>
+A citizen app and a command center on one FastAPI backend that turns an emergency report into a coordinated, traffic-aware response. My part was mostly the backend: dispatch planning, routing and re-planning. [**Repo →**](https://github.com/MahmoudNagiubX/SirenGrid)
 
----
+<br>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=karimsamer100&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
-</p>
+<a href="https://github.com/karimsamer100/MNIST-Classification-ML-Project"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/mnist.svg"><img src="assets/light/mnist.svg" alt="MNIST from scratch: classic ML with NumPy only"></picture></a>
 
-<p align="center">
-  <em>"Blending engineering logic with data-driven creativity."</em> ⚙️
-</p>
+<sub><code>Python</code> <code>NumPy</code> <code>pandas</code> <code>Matplotlib</code></sub>
+
+KNN, logistic/softmax regression, Gaussian Naive Bayes, nearest centroid and PCA written by hand, with cross-validation, regularisation analysis and learning curves. Best 10-class result: **89.21%** with my own softmax regression. [**Repo →**](https://github.com/karimsamer100/MNIST-Classification-ML-Project)
+
+<br>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/sec-stack.svg"><img src="assets/light/sec-stack.svg" alt="Stack"></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/stack.svg"><img src="assets/light/stack.svg" alt="Tech stack by layer. Applied AI: RAG, LLM apps, agents and tool calling, embeddings, FAISS, ChromaDB, Ollama. ML and data: scikit-learn, XGBoost, CatBoost, pandas, NumPy, MLflow. Backend and infra: FastAPI, REST, Docker, Linux, Git, SQL. Languages: Python, C++, Java, C#, R, JavaScript."></picture>
+
+<br>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/sec-path.svg"><img src="assets/light/sec-path.svg" alt="Path so far"></picture>
+
+| When | Where | What |
+| :-- | :-- | :-- |
+| <sub>2026 · Jul – Sep</sub> | **Konecta** | Generative AI Intern: agentic AI, RAG workflows, tool-using agents, structured outputs |
+| <sub>2026 · Aug</sub> | **Dell Technologies Egypt** | Summer Technology Internship |
+| <sub>2026 · Aug</sub> | **Cisco Systems Egypt** | Data Center & Networking summer program |
+| <sub>2026</sub> | **DEPI** | Microsoft Machine Learning Engineer track |
+| <sub>2025 · Aug – Oct</sub> | **GSS** | Digital Transformation Engineering Intern: UiPath / RPA workflows |
+| <sub>2025</sub> | **CIB Egypt** | The Green Leap summer program: digital transformation, responsible AI |
+| <sub>2025</sub> | **Huawei × NTI** | Big Data training: Hadoop ecosystem, Huawei MRS |
+
+<sub>**Certifications** · Machine Learning Specialization (DeepLearning.AI) · AWS Academy Cloud Foundations · Huawei HCIA-Big Data · SAS Responsible Innovation & Trustworthy AI · UiPath Automation Developer Associate training · IELTS 7.5 (C1)</sub>
+
+<br>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/sec-now.svg"><img src="assets/light/sec-now.svg" alt="Now"></picture>
+
+- **Learning:** ML engineering done properly: model evaluation, error analysis and hyperparameter tuning. Then PyTorch, fine-tuning (LoRA / QLoRA) and MLOps.
+- **Building:** a backend-heavy graduation project with LLM components.
+- **Open to:** conversations about AI engineering, RAG systems and backend work. The fastest way in is [LinkedIn](https://www.linkedin.com/in/karim-samer-5965672b2/) or [email](mailto:karimsamer100@gmail.com).
+
+<br>
+
+<p align="center"><sub>Every graphic on this page is a hand-built, animated SVG generated by <a href="scripts/build.py"><code>scripts/build.py</code></a>. Light and dark aware, and still when you prefer reduced motion.</sub></p>
