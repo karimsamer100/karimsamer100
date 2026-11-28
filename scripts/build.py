@@ -137,13 +137,13 @@ def header(t):
     a = t["accent"]
     s.css.append(
         "@keyframes wipe{from{transform:scaleX(0)}to{transform:scaleX(1)}}"
-        ".wipe{transform-origin:0 0;animation:wipe 1.1s cubic-bezier(.7,0,.2,1) both}"
+        ""
         "@keyframes draw{from{stroke-dashoffset:1080}to{stroke-dashoffset:0}}"
-        ".line{stroke-dasharray:1080;animation:draw 1.6s .5s cubic-bezier(.6,0,.2,1) both}"
+        ""
         "@keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}"
-        ".rise{animation:rise .8s both}.d1{animation-delay:.35s}.d2{animation-delay:.6s}.d3{animation-delay:.9s}"
+        ""
         "@keyframes travel{0%{transform:translateX(0);opacity:0}4%{opacity:1}92%{opacity:1}100%{transform:translateX(1080px);opacity:0}}"
-        ".pkt{animation:travel 5s 2.1s linear infinite;opacity:0}"
+        ".pkt{animation:travel 5s .4s linear infinite;opacity:0}"
         "@keyframes ping{0%,100%{r:7}50%{r:11}}"
         "@keyframes caret{50%{opacity:0}}.caret{animation:caret 1s steps(1) infinite}"
     )
@@ -172,7 +172,7 @@ def header(t):
     stops = ["data", "features", "model", "retrieval", "api", "production"]
     for i, label in enumerate(stops):
         x = 60 + i * 1080 / (len(stops) - 1)
-        delay = 2.1 + 5 * (x - 60) / 1080
+        delay = 0.4 + 5 * (x - 60) / 1080
         s.css.append(f".n{i}{{animation:ping 5s {delay - 0.25:.2f}s ease-in-out infinite}}")
         s.add(f'<circle class="n{i}" cx="{x:.1f}" cy="{y}" r="7" fill="{t["bg"]}" stroke="{a}" stroke-width="3"/>')
         anchor = "start" if i == 0 else "end" if i == len(stops) - 1 else "middle"
@@ -200,7 +200,7 @@ def drrepo(t):
                "Score ≠ certainty. Fix plan ordered by your goal.")
     a = t["accent"]
     s.css.append("@keyframes flash{0%,18%,100%{fill:var(--c)}6%{fill:var(--h)}}"
-                 "@keyframes fill{0%,10%{transform:scaleX(0)}45%,90%{transform:scaleX(var(--v))}100%{transform:scaleX(0)}}"
+                 "@keyframes fill{0%,25%{transform:scaleX(var(--v))}35%{transform:scaleX(0)}70%,100%{transform:scaleX(var(--v))}}"
                  ".bar{transform-box:fill-box;transform-origin:0 0;animation:fill 6s ease-in-out infinite}")
     # repo box
     s.add(f'<rect x="590" y="140" width="96" height="62" rx="10" fill="{t["card"]}" stroke="{t["fg"]}" stroke-width="1.5"/>')
@@ -266,9 +266,9 @@ def supportrag(t):
                "FAISS retrieval → LLM, behind a FastAPI service.")
     a = t["accent"]
     s.css.append("@keyframes q{0%,10%{opacity:0;r:0}20%,85%{opacity:1;r:7}100%{opacity:0;r:7}}"
-                 ".q{animation:q 5s infinite}"
-                 "@keyframes nn{0%,22%{opacity:0}32%,85%{opacity:1}100%{opacity:0}}.nn{animation:nn 5s infinite}"
-                 "@keyframes ans{0%,45%{opacity:0;transform:translateX(-6px)}55%,88%{opacity:1;transform:none}100%{opacity:0}}.ans{animation:ans 5s infinite}")
+                 ".q{animation:q 5s -3s infinite}"
+                 "@keyframes nn{0%,22%{opacity:0}32%,85%{opacity:1}100%{opacity:0}}.nn{animation:nn 5s -3s infinite}"
+                 "@keyframes ans{0%,45%{opacity:0;transform:translateX(-6px)}55%,88%{opacity:1;transform:none}100%{opacity:0}}.ans{animation:ans 5s -3s infinite}")
     s.chip(588, 154, "question", 15)
     s.add(f'<path d="M690 171 H720" stroke="{t["rule"]}" stroke-width="2"/>')
     bx, by, bw, bh = 720, 58, 250, 226
@@ -362,7 +362,7 @@ def mnist(t):
         for c, ch in enumerate(row):
             if ch == "#":
                 s.add(f'<rect x="{x0+c*cs+1}" y="{y0+r*cs+1}" width="{cs-2}" height="{cs-2}" rx="2" fill="{t["fg"]}" '
-                      f'style="animation:px 6s {(r*14+c)*0.004:.3f}s infinite"/>')
+                      f'style="animation:px 6s {(r*14+c)*0.004-3:.3f}s infinite"/>')
     s.text(x0, 318, "28×28 → 784 → W·x + b → softmax", "mono", 13, "mute")
     s.add(f'<path d="M846 170 H880" stroke="{t["rule"]}" stroke-width="2"/>')
     s.add(f'<path d="M872 162 L882 170 L872 178" fill="none" stroke="{t["rule"]}" stroke-width="2"/>')
@@ -372,7 +372,7 @@ def mnist(t):
         x = bx + i * (bw + gap)
         h = max(6, p * hmax)
         col = a if i == 3 else t["mute"]
-        s.add(f'<rect class="b" style="animation-delay:{0.04*i:.2f}s" x="{x}" y="{base-h:.1f}" width="{bw}" height="{h:.1f}" rx="3" fill="{col}" opacity="{1 if i==3 else .45}"/>')
+        s.add(f'<rect class="b" style="animation-delay:{0.04*i-3:.2f}s" x="{x}" y="{base-h:.1f}" width="{bw}" height="{h:.1f}" rx="3" fill="{col}" opacity="{1 if i==3 else .45}"/>')
         s.text(x + bw / 2, base + 22, str(i), "mono", 13, "accent" if i == 3 else "mute", "middle")
     return s
 
@@ -401,7 +401,7 @@ def stack(t):
         s.add(f'<circle cx="246" cy="{y+21}" r="6" fill="{t["bg"]}" stroke="{a}" stroke-width="3"/>')
         x = 276
         for j, it in enumerate(items):
-            s.add(f'<g style="animation:in .5s {0.15*i+0.05*j:.2f}s both">')
+            s.add('<g>')
             hl = i == 0 and j < 3
             x += s.chip(x, y + 4, it, 17, 16, 36, stroke="accent" if hl else "rule",
                         fill="accent" if hl else "card", color="on" if hl else "fg", font="sansm") + 10
@@ -421,13 +421,12 @@ def button(t, label, w=None):
 
 
 def divider(t, label):
-    s = Svg(1200, 64, t, label)
-    s.parts = []  # transparent: no card background
-    a = t["accent"]
-    s.text(0, 40, label, "mono", 18, "accent", ls=2)
-    lw = measure(label, "mono", 18) + label.count("") * 0 + len(label) * 2
-    s.add(f'<line x1="{lw+20:.1f}" y1="34" x2="1200" y2="34" stroke="{t["rule"]}" stroke-width="1.5"/>')
-    out = s.render().replace(f'<rect width="1200" height="64" rx="22" fill="{t["bg"]}"/>', "")
+    s = Svg(1200, 72, t, label)
+    s.text(0, 48, label, "mono", 28, "accent", ls=3)
+    lw = measure(label, "mono", 28) + len(label) * 3
+    s.add(f'<line x1="{lw+24:.1f}" y1="38" x2="1200" y2="38" stroke="{t["rule"]}" stroke-width="2"/>')
+    # transparent: drop the card background so the page colour shows through
+    out = s.render().replace(f'<rect width="1200" height="72" rx="22" fill="{t["bg"]}"/>', "")
     return out
 
 
