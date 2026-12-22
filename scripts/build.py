@@ -435,6 +435,7 @@ def main():
         "header": header, "drrepo": drrepo, "distributed-rag": distrag,
         "support-rag": supportrag, "sirengrid": sirengrid, "mnist": mnist,
         "stack": stack,
+        "btn-portfolio": lambda t: button(t, "Portfolio", 180),
         "btn-cv": lambda t: button(t, "CV", 120),
         "btn-linkedin": lambda t: button(t, "LinkedIn", 170),
         "btn-email": lambda t: button(t, "Email", 140),

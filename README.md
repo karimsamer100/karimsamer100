@@ -1,6 +1,7 @@
 <a href="https://github.com/karimsamer100"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/header.svg"><img src="assets/light/header.svg" alt="Karim Samer. AI Systems Engineer in the making. B.Sc. Computer and AI Engineering, Ain Shams University and UEL, class of 2027, Cairo."></picture></a>
 
 <p align="center">
+  <a href="https://karimsamer.pages.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/btn-portfolio.svg"><img src="assets/light/btn-portfolio.svg" alt="Portfolio" height="44"></picture></a>&nbsp;
   <a href="https://drive.google.com/file/d/1mnnPJxum0sOK3iSTkrodA1I2yEziHQOo/view?usp=sharing"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/btn-cv.svg"><img src="assets/light/btn-cv.svg" alt="Open CV" height="44"></picture></a>&nbsp;
   <a href="https://www.linkedin.com/in/karim-samer-5965672b2/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/btn-linkedin.svg"><img src="assets/light/btn-linkedin.svg" alt="LinkedIn" height="44"></picture></a>&nbsp;
   <a href="mailto:karimsamer100@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/btn-email.svg"><img src="assets/light/btn-email.svg" alt="Email" height="44"></picture></a>&nbsp;
@@ -69,13 +70,13 @@ KNN, logistic/softmax regression, Gaussian Naive Bayes, nearest centroid and PCA
 | <sub>2025</sub> | **CIB Egypt** | The Green Leap summer program: digital transformation, responsible AI |
 | <sub>2025</sub> | **Huawei × NTI** | Big Data training: Hadoop ecosystem, Huawei MRS |
 
-<sub>**Certifications** · Machine Learning Specialization (DeepLearning.AI) · AWS Academy Cloud Foundations · Huawei HCIA-Big Data · SAS Responsible Innovation & Trustworthy AI · UiPath Automation Developer Associate training · IELTS 7.5 (C1)</sub>
+<sub>**Certifications** · [Applied Machine Learning in Python](https://coursera.org/verify/ISG1QZXWRCOT) (University of Michigan) · [PyTorch: Fundamentals](https://coursera.org/verify/8TPHC7B6SPLI) (DeepLearning.AI) · [Intro to Deep Learning & Neural Networks](https://coursera.org/verify/P0XO40I4K464) (IBM) · AWS Academy Cloud Foundations · Huawei HCIA-Big Data · SAS Responsible Innovation & Trustworthy AI · UiPath Automation Developer Associate training · IELTS 7.5 (C1)</sub>
 
 <br>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/sec-now.svg"><img src="assets/light/sec-now.svg" alt="Now"></picture>
 
-- **Learning:** ML engineering done properly: model evaluation, error analysis and hyperparameter tuning. Then PyTorch, fine-tuning (LoRA / QLoRA) and MLOps.
+- **Learning:** deep learning with PyTorch. Next up: transformers, fine-tuning (LoRA / QLoRA) and MLOps.
 - **Building:** a backend-heavy graduation project with LLM components.
 - **Open to:** conversations about AI engineering, RAG systems and backend work. The fastest way in is [LinkedIn](https://www.linkedin.com/in/karim-samer-5965672b2/) or [email](mailto:karimsamer100@gmail.com).
 
